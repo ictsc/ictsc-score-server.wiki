@@ -27,6 +27,8 @@ docker-compose exec api rails db:setup
 |API ログイン | http://localhost:8900/sessions  |
 |API GraphQLエンドポイント | http://localhost:8900/graphql  |
 
+## ファイルツリー
+
 
 ## 旧スコアサーバーの動作確認
 
@@ -65,6 +67,3 @@ docker-compose run --rm api_old rake db:setup db:seed_fu
 
 他にも大量にユーザーが作られるので詳細は `api-old`ブランチの `api/db/fixtures/development/test_data.rb` を参照。
 * https://github.com/ictsc/ictsc-score-server/blob/api-old/api/db/fixtures/development/test_data.rb
-
-## ファイルツリー
-
