@@ -30,13 +30,16 @@ docker-compose exec api rails db:setup
 
 ## 旧スコアサーバーの動作確認
 
-開発中に旧スコアサーバの動作確認をしやすいように変更を加えた`api-old`ブランチが用意してあります。
+開発中に旧スコアサーバの動作確認をしやすいように変更を加えた`api-old`ブランチが用意してあります。    
+下記の例ではgitの`worktree`という機能を使う。
 
 ```
-# リポジトリのクローン後cd
+# 既にクローンしてあるディレクトリにcd
 
-# ディレクトリ名は任意(間違えてコミットしないように ~/.gitignore に追記するとよい)
+# worktreeを使って、任意のディレクトリに任意のブランチをチェックアウト
+# チェックアウト先のディレクトリを間違えてコミットしないように ~/.gitignore に追記するとよい
 git worktree add .git-wt-api-old/ api-old
+
 cd .git-wt-api-old/
 docker-compose pull
 docker-compose up
