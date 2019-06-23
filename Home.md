@@ -24,7 +24,7 @@ docker-compose exec api rails db:setup
 |:-|:-|
 |フロントエンド | http://localhost:8901  |
 |API | http://localhost:8900  |
-|API ログイン | http://localhost:8900/sessions  |
+|API ログイン/ログアウト | http://localhost:8900/sessions  |
 |API GraphQLエンドポイント | http://localhost:8900/graphql  |
 
 ## ファイルツリー
