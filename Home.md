@@ -27,4 +27,23 @@ docker-compose exec api rails db:setup
 |API ログイン/ログアウト | http://localhost:8900/sessions  |
 |API GraphQLエンドポイント | http://localhost:8900/graphql  |
 
+## リポジトリ運用
+
+試験的にgit-flowで運用する。   
+
+git-flowを選んだ大まかな理由としては以下
+* スコアサーバは年3回利用する予定 == 年3回リリース
+* リハーサル後は機能追加を止めたいけど開発は続けたいので、プロダクションブランチと開発ブランチを分けたい
+* リハーサル後もバグフィックはマージしたい
+
+git-flowはサポートツールがあるので使うと少し運用が楽。
+
+ツールインストール後にリポジトリのディレクトリに移動して以下を実行
+
+```sh
+git flow init -d
+git config gitflow.prefix.versiontag v
+```
+
+
 ## ファイルツリー
