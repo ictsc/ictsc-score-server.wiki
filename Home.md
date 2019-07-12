@@ -36,7 +36,7 @@ docker-compose exec api rails db:setup
 |staff | staff |
 |audience | audience | 
 | player | team a |
-| player | team b (a ~ azぐらいまである) |
+| player | team b (a ~ brぐらいまである) |
 
 
 ## リポジトリ運用
