@@ -27,6 +27,18 @@ docker-compose exec api rails db:setup
 |API ログイン/ログアウト | http://localhost:8900/api/sessions  |
 |API GraphQLエンドポイント | http://localhost:8900/api/graphql  |
 
+## 開発環境で用意されるユーザー
+
+パスワードはユーザー名と同じ  
+
+|権限| ユーザー名 |
+|:-|:-|
+|staff | staff |
+|audience | audience | 
+| player | team a |
+| player | team b (a ~ azぐらいまである) |
+
+
 ## リポジトリ運用
 
 試験的にgit-flowで運用する。   
