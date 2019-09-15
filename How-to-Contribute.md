@@ -21,20 +21,25 @@
 文字数の上限は `text_size_limit` でUIに伝えてテキストフィールドに表示されるようになっている。
 カラム毎にリミットを変えると上記の仕組みがややこしくなるので統一している。
 
+
 #### 2. アクセス制限について
 
 情報へのアクセス制限を簡素にするため3つの取り組みがされている
 
 1. 基本的に未ログインでは一切の情報にアクセスできない
-2. 基本的にデータへのアクセス制限は[readable.rb](https://github.com/ictsc/ictsc-score-server/blob/develop/api/app/models/concerns/readable.rb)に集約されている
-3. 基本的にデータの追加・更新・削除は[acl.rb](https://github.com/ictsc/ictsc-score-server/blob/develop/api/app/graphql/acl.rb)に集約されている
+1. 基本的にGraphQLからのみデータが取得可能
+1. 基本的にデータ取得制限は[readable.rb](https://github.com/ictsc/ictsc-score-server/blob/develop/api/app/models/concerns/readable.rb)に集約されている
+1. 基本的にデータの追加・更新・削除は[acl.rb](https://github.com/ictsc/ictsc-score-server/blob/develop/api/app/graphql/acl.rb)に集約されている
 
 具体的には
 * GraphQLのQueryで値を返す際は `Notice.readables(team: self.current_team!)`
-* Mutationの実行時は適切な位置で `Acl.permit!(mutation: self, args: {})`
+* Mutationの実行時は適当な位置で `Acl.permit!(mutation: self, args: {})`
 * Mutationの戻り地は `notice.readable(team: self.current_team!)`
 * 削除系のMutationの戻り地は少々特殊で `notice.filter_columns(team: self.current_team!)`
 
+
+
+####
 
 
 ## UIを作る上で気をつけること
