@@ -12,6 +12,13 @@
     * 急ぎならSlackでメンションする
     * （見て欲しい人というのはもともとそこを実装した人とかの事を指す）
 
+## 参考ドキュメント
+
+* GraphQL Official Spec https://graphql.github.io/graphql-spec/
+* graphql-ruby https://github.com/rmosolgo/graphql-ruby/blob/master/guides
+* RSpec https://relishapp.com/rspec/rspec-core/docs
+* Vue https://jp.vuejs.org/
+* Vuetify https://vuetifyjs.com/en/
 
 
 ## APIを作る上で気をつけること
