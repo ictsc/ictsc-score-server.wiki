@@ -15,6 +15,7 @@
 ## 参考ドキュメント
 
 * GraphQL Official Spec https://graphql.github.io/graphql-spec/
+* Rails https://railsguides.jp/
 * graphql-ruby https://github.com/rmosolgo/graphql-ruby/blob/master/guides
 * RSpec https://relishapp.com/rspec/rspec-core/docs
 * Vue https://jp.vuejs.org/
