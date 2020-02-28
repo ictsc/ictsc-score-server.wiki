@@ -6,7 +6,8 @@ cd ictsc-score-server
 cp .env.sample .env
 docker-compose pull
 docker-compose up
-docker-compose exec api rails db:setup
+# 必要なら
+# docker-compose exec api rails db:setup
 ```
 
 ## ポート
