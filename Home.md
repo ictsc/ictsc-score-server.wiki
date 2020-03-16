@@ -7,7 +7,7 @@ cp .env.sample .env
 docker-compose pull
 docker-compose up
 # 必要なら
-# docker-compose exec api rails db:setup
+# docker-compose exec api bundle exec rails db:setup
 ```
 
 ## ポート
@@ -38,24 +38,3 @@ docker-compose up
 |audience | audience | 
 | player | team a |
 | player | team b (a ~ brぐらいまである) |
-
-
-## リポジトリ運用
-
-試験的にgit-flowで運用する。   
-あくまでコアコミッターがこの運用をするだけなので、他のコミッターはdevelopから適当にブランチを切ってPRを送れば良い。  
-また、この運用はコスパが悪ければ止める。  
-
-git-flowを選んだ大まかな理由としては以下
-* スコアサーバは年一次予選・二次予選・本戦・予備校数回で利用する
-* リハーサル後は機能追加を止めたいけど開発は続けたいので、本番ブランチと開発ブランチを分けたい
-* リハーサル後もバグフィックはマージしたい
-
-git-flowはサポートツールがあるので使うと少し運用が楽。
-
-ツールインストール後にリポジトリのディレクトリに移動して以下を実行
-
-```sh
-git flow init -d
-git config gitflow.prefix.versiontag v
-```
