@@ -6,7 +6,7 @@ cd ictsc-score-server
 cp .env.sample .env
 docker-compose pull
 docker-compose up
-# 必要なら
+# 必要なら(通常は自動で実行される)
 # docker-compose exec api bundle exec rails db:setup
 ```
 
