@@ -10,21 +10,11 @@ docker-compose up
 # docker-compose exec api bundle exec rails db:setup
 ```
 
-## ポート
-
-|種類|ポート|
-|:-|:-|
-|API| 8900 |
-|UI| 8901 |
-|DB | 8902 |
-|REDIS| 8903 |
-
 ## アクセス方法のサンプル
 
 |用途|URL|
 |:-|:-|
-|フロントエンド | http://localhost:8901  |
-|API | http://localhost:8900  |
+|UI | http://localhost:8900  |
 |API ログイン/ログアウト | http://localhost:8900/api/sessions  |
 |API GraphQLエンドポイント | http://localhost:8900/api/graphql  |
 
